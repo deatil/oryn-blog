@@ -21,4 +21,4 @@ jobs:
       - name: Report
         run: odin report
       - name: Test
-        run: odin run . -collection:oryn=oryn
+        run: odin build . -out:oryn-blog -collection:oryn=oryn
